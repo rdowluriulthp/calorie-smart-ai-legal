@@ -197,6 +197,15 @@ h1 {
   color: var(--muted);
 }
 
+.contact-email {
+  display: inline-block;
+  margin: 0.35rem 0 0.75rem;
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--accent-dark);
+  letter-spacing: -0.02em;
+}
+
 .footer {
   margin-top: 2rem;
   padding-top: 1.25rem;

@@ -9,6 +9,7 @@ Static HTML for **Privacy Policy** and **Terms of Use**, ready for GitHub Pages.
 | `index.html` | Landing page with links |
 | `privacy-policy.html` | Privacy Policy |
 | `terms-of-use.html` | Terms of Use |
+| `contact-us.html` | Contact / support |
 | `styles.css` | Shared styles |
 
 ## Publish on GitHub Pages
@@ -22,6 +23,7 @@ Static HTML for **Privacy Policy** and **Terms of Use**, ready for GitHub Pages.
    - `https://<username>.github.io/calorie-smart-ai-legal/`
    - `https://<username>.github.io/calorie-smart-ai-legal/privacy-policy.html`
    - `https://<username>.github.io/calorie-smart-ai-legal/terms-of-use.html`
+   - `https://<username>.github.io/calorie-smart-ai-legal/contact-us.html`
 
 ### Optional custom domain
 
